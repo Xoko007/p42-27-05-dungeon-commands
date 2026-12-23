@@ -161,7 +161,7 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Команда rest | | |
+| 1. Команда rest | Game.cs, Actions.cs, Commands.cs | Actions: метод Rest; Game.Execute: case "rest"; Commands.Help: строка про rest |
 | 2. Команда monsters | | |
 | 3. Команда sell N | | |
 
