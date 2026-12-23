@@ -162,7 +162,7 @@ y = 9   ##########
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
 | 1. Команда rest | Game.cs, Actions.cs, Commands.cs | Actions: метод Rest; Game.Execute: case "rest"; Commands.Help: строка про rest |
-| 2. Команда monsters | | |
+| 2. Команда monsters | Game.cs, Renderer.cs, Commands.cs | Renderer: метод MonstersText; Game.Execute: case "monsters" (ход не тратит); Commands.Help |
 | 3. Команда sell N | | |
 
 ## Как выполнить
