@@ -19,6 +19,23 @@ public class Shop
         return _goods[index];
     }
 
+    // Игрок продаёт предмет номер number (номера с 1) за половину цены, с округлением вниз.
+    // Ключ продать нельзя.
+    public string Sell(Player player, int number)
+    {
+        Item item = player.Bag.Get(number - 1);
+        if (item == null)
+            return "В сумке нет предмета с номером " + number + ".";
+
+        if (item.Kind == Item.Key)
+            return "Ключ продать нельзя.";
+
+        int price = item.Price / 2;
+        player.Bag.RemoveAt(number - 1);
+        player.AddGold(price);
+        return "Вы продали: " + item.Name + " за " + price + " зол.";
+    }
+
     // Игрок покупает товар с номером number (номера с 1, как в списке товаров).
     // Возвращает сообщение для игрока.
     // Покупка не удаётся, если такого товара нет, в сумке нет места или не хватает золота.

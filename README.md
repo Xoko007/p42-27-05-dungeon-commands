@@ -163,7 +163,7 @@ y = 9   ##########
 |---|---|---|
 | 1. Команда rest | Game.cs, Actions.cs, Commands.cs | Actions: метод Rest; Game.Execute: case "rest"; Commands.Help: строка про rest |
 | 2. Команда monsters | Game.cs, Renderer.cs, Commands.cs | Renderer: метод MonstersText; Game.Execute: case "monsters" (ход не тратит); Commands.Help |
-| 3. Команда sell N | | |
+| 3. Команда sell N | Game.cs, Actions.cs, Shop.cs, Commands.cs | Actions: метод Sell; Shop: метод Sell (половина цены, ключ не продаётся); Game.Execute: case "sell"; Commands.Help |
 
 ## Как выполнить
 
